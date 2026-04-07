@@ -1,0 +1,10 @@
+{
+	"name": "get-webpage",
+	"version": "1.0.0",
+	"type": "module",
+	"description": "Fetch and extract readable content from any webpage via Puppeteer, reusing the persistent Chrome instance",
+	"license": "MIT",
+	"dependencies": {
+		"puppeteer": "npm:rebrowser-puppeteer@^24.8.1"
+	}
+}

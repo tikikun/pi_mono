@@ -1,0 +1,4 @@
+{
+  "defaultProvider": "my-endpoint",
+  "defaultModel": "gemma-4-31B-it-Q8_0.gguf"
+}
